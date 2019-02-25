@@ -1,7 +1,7 @@
 Crea un proyecto de Rails API-only (cualquier versión de rails >= 4.2), usando postgres como base de datos.
 El proyecto será una app con un CRUD de "pacientes" y un CRUD de "citas".
 
-Cre el proyecto en un nuevo repositorio en tu cuenta de github.
+Crea el proyecto en un nuevo repositorio en tu cuenta de github.
 
 ## Schema:
 
