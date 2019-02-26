@@ -25,7 +25,7 @@ Crea el proyecto en un nuevo repositorio en tu cuenta de github.
 La API tiene que poder hacer lo siguiente:
 - CRUD appointments
 - CRUD patients
-- Al crear un appointment, mandar dos recordatorios vía email (usa la clase FakeReminder) al patient y al, physician; sólo si, `appointment.reminder = true`
+- Al crear un appointment, mandar dos reminders vía email (usa la clase FakeReminder) al patient y al, physician; sólo si, `appointment.reminder = true`
 - Reenviar los reminders 
 
 FakeReminder (incluye esta clase en el proyecto, refactorizala si es necesario)
